@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Academy - Where Curiosity Meets Innovation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Cursor Follower -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-outline" id="cursorOutline"></div>
+
+    <!-- Top Navigation Bar -->
+    <nav class="top-navbar" id="topNavbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <span class="logo-icon">✨</span>
+                <span class="logo-text"> Academy</span>
+            </div>
+            <ul class="navbar-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#journey" class="nav-link">About</a></li>
+                <li><a href="#learn" class="nav-link">Programs</a></li>
+                <li><a href="#spaces" class="nav-link">Campus</a></li>
+                <li><a href="#voices" class="nav-link">Testimonials</a></li>
+                <li><a href="#connect" class="nav-link">Contact</a></li>
+            </ul>
+            <a href="#connect" class="navbar-cta">Enroll Now</a>
+        </div>
+    </nav>
+
+    <!-- Side Navigation -->
+    <nav class="side-nav">
+        <div class="nav-dots">
+            <a href="#hero" class="dot active" data-tooltip="Home"></a>
+            <a href="#journey" class="dot" data-tooltip="Journey"></a>
+            <a href="#learn" class="dot" data-tooltip="Learning"></a>
+            <a href="#spaces" class="dot" data-tooltip="Spaces"></a>
+            <a href="#voices" class="dot" data-tooltip="Voices"></a>
+            <a href="#connect" class="dot" data-tooltip="Connect"></a>
+        </div>
+    </nav>
+
+    <!-- Theme Switcher Dropdown -->
+    <div class="theme-switcher" id="themeSwitcher">
+        <button class="theme-toggle-btn" id="themeToggleBtn">
+            <i class="fas fa-palette"></i>
+            <span>Themes</span>
+        </button>
+        <div class="theme-dropdown" id="themeDropdown">
+            <button class="theme-btn" data-theme="purple" title="Purple Theme">
+                <span class="theme-color" style="background: linear-gradient(135deg, #8b5cf6, #ec4899);"></span>
+                <span class="theme-name">Purple</span>
+            </button>
+            <button class="theme-btn" data-theme="blue" title="Blue Theme">
+                <span class="theme-color" style="background: linear-gradient(135deg, #3b82f6, #06b6d4);"></span>
+                <span class="theme-name">Blue</span>
+            </button>
+            <button class="theme-btn" data-theme="green" title="Green Theme">
+                <span class="theme-color" style="background: linear-gradient(135deg, #10b981, #34d399);"></span>
+                <span class="theme-name">Green</span>
+            </button>
+            <button class="theme-btn" data-theme="orange" title="Orange Theme">
+                <span class="theme-color" style="background: linear-gradient(135deg, #f59e0b, #f97316);"></span>
+                <span class="theme-name">Orange</span>
+            </button>
+            <button class="theme-btn" data-theme="red" title="Red Theme">
+                <span class="theme-color" style="background: linear-gradient(135deg, #ef4444, #f43f5e);"></span>
+                <span class="theme-name">Red</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#hero">Home</a>
+        <a href="#journey">Journey</a>
+        <a href="#learn">Learning</a>
+        <a href="#spaces">Spaces</a>
+        <a href="#voices">Voices</a>
+        <a href="#connect">Connect</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+            <div class="floating-shape shape-4"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">EST. 1995</div>
+            <h1 class="hero-title">
+                <span class="title-line">Think</span>
+                <span class="title-line highlight">Different</span>
+                <span class="title-line">Learn Better</span>
+            </h1>
+            <p class="hero-text">Where every student's curiosity becomes their superpower</p>
+            <div class="hero-cta">
+                <a href="#connect" class="cta-btn">
+                    <span>Start Your Journey</span>
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>Scroll to explore</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Journey Section -->
+    <section id="journey" class="journey">
+        <div class="container">
+            <div class="journey-intro">
+                <span class="section-label">Our Philosophy</span>
+                <h2 class="section-title">Education is a <span class="text-gradient">Journey</span>, Not a Destination
+                </h2>
+            </div>
+
+            <!-- Image Gallery -->
+            <div class="image-showcase">
+                <div class="showcase-image main-image">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&h=600&fit=crop"
+                        alt="Students learning">
+                    <div class="image-overlay">
+                        <h3>Inspiring Young Minds</h3>
+                    </div>
+                </div>
+                <div class="showcase-image">
+                    <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=400&h=600&fit=crop"
+                        alt="Student studying">
+                    <div class="image-overlay">
+                        <h3>Focused Learning</h3>
+                    </div>
+                </div>
+                <div class="showcase-image">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400&h=600&fit=crop"
+                        alt="Classroom">
+                    <div class="image-overlay">
+                        <h3>Modern Classrooms</h3>
+                    </div>
+                </div>
+            </div>
+
+            <div class="journey-grid">
+                <div class="journey-card" data-color="purple">
+                    <div class="card-number">01</div>
+                    <h3>Curiosity First</h3>
+                    <p>We don't just teach answers. We inspire questions that lead to lifelong learning.</p>
+                </div>
+                <div class="journey-card" data-color="blue">
+                    <div class="card-number">02</div>
+                    <h3>Individual Paths</h3>
+                    <p>Every student learns differently. We celebrate uniqueness and adapt to each learner.</p>
+                </div>
+                <div class="journey-card" data-color="pink">
+                    <div class="card-number">03</div>
+                    <h3>Real World Ready</h3>
+                    <p>Beyond textbooks - we prepare students for challenges they haven't even imagined yet.</p>
+                </div>
+            </div>
+            <div class="stats-row">
+                <div class="stat-box">
+                    <div class="stat-number" data-target="1200">0</div>
+                    <div class="stat-label">Creative Minds</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number" data-target="65">0</div>
+                    <div class="stat-label">Expert Mentors</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number" data-target="99">0</div>
+                    <div class="stat-label">Success Rate %</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number" data-target="30">0</div>
+                    <div class="stat-label">Years Excellence</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Programs -->
+    <section id="learn" class="learn">
+        <div class="learn-header">
+            <span class="section-label">Programs</span>
+            <h2 class="section-title">Choose Your <span class="text-gradient">Adventure</span></h2>
+        </div>
+        <div class="programs-showcase">
+            <div class="program-item" data-program="explorers">
+                <div class="program-visual">
+                    <div class="visual-icon">🚀</div>
+                </div>
+                <div class="program-info">
+                    <h3>Little Explorers</h3>
+                    <span class="age-badge">Ages 3-5</span>
+                    <p>Where imagination meets discovery. Play-based learning that sparks curiosity and builds social
+                        skills.</p>
+                    <ul class="program-features">
+                        <li>Creative Play Labs</li>
+                        <li>Nature Discovery</li>
+                        <li>Music & Movement</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="program-item" data-program="innovators">
+                <div class="program-visual">
+                    <div class="visual-icon">💡</div>
+                </div>
+                <div class="program-info">
+                    <h3>Young Innovators</h3>
+                    <span class="age-badge">Grades 1-5</span>
+                    <p>Building foundations while encouraging creative problem-solving and critical thinking.</p>
+                    <ul class="program-features">
+                        <li>STEAM Integration</li>
+                        <li>Project-Based Learning</li>
+                        <li>Digital Literacy</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="program-item" data-program="pioneers">
+                <div class="program-visual">
+                    <div class="visual-icon">🎯</div>
+                </div>
+                <div class="program-info">
+                    <h3>Pioneers</h3>
+                    <span class="age-badge">Grades 6-8</span>
+                    <p>Developing independence, leadership, and advanced academic skills for future success.</p>
+                    <ul class="program-features">
+                        <li>Advanced Curriculum</li>
+                        <li>Leadership Programs</li>
+                        <li>Career Exploration</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="program-item" data-program="leaders">
+                <div class="program-visual">
+                    <div class="visual-icon">🌟</div>
+                </div>
+                <div class="program-info">
+                    <h3>Future Leaders</h3>
+                    <span class="age-badge">Grades 9-12</span>
+                    <p>College prep excellence with real-world experience and personalized pathways.</p>
+                    <ul class="program-features">
+                        <li>AP & Honors Courses</li>
+                        <li>Internship Programs</li>
+                        <li>University Partnerships</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spaces Section -->
+    <section id="spaces" class="spaces">
+        <div class="container">
+            <span class="section-label">Our Campus</span>
+            <h2 class="section-title">Spaces That <span class="text-gradient">Inspire</span></h2>
+            <div class="spaces-grid">
+                <div class="space-card large">
+                    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&h=600&fit=crop"
+                        alt="Science Lab" class="space-image">
+                    <div class="space-content">
+                        <h3>Innovation Labs</h3>
+                        <p>Where science meets imagination</p>
+                    </div>
+                </div>
+                <div class="space-card">
+                    <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=400&h=600&fit=crop"
+                        alt="Art Studio" class="space-image">
+                    <div class="space-content">
+                        <h3>Creative Studios</h3>
+                        <p>Art, music & design</p>
+                    </div>
+                </div>
+                <div class="space-card">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=400&h=600&fit=crop"
+                        alt="Computer Lab" class="space-image">
+                    <div class="space-content">
+                        <h3>Tech Hub</h3>
+                        <p>Coding & robotics</p>
+                    </div>
+                </div>
+                <div class="space-card">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=400&h=600&fit=crop"
+                        alt="Outdoor Learning" class="space-image">
+                    <div class="space-content">
+                        <h3>Outdoor Learning</h3>
+                        <p>Nature classrooms</p>
+                    </div>
+                </div>
+                <div class="space-card large">
+                    <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800&h=600&fit=crop"
+                        alt="Sports Complex" class="space-image">
+                    <div class="space-content">
+                        <h3>Athletic Complex</h3>
+                        <p>Sports & wellness center</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Voices Section -->
+    <section id="voices" class="voices">
+        <div class="voices-header">
+            <span class="section-label">Community</span>
+            <h2 class="section-title">Voices of <span class="text-gradient">Nova</span></h2>
+        </div>
+        <div class="voices-carousel">
+            <div class="voice-card">
+                <div class="voice-quote">
+                    "My daughter went from hating math to asking for extra problems. The teachers here don't just teach
+                    - they ignite passion."
+                </div>
+                <div class="voice-author">
+                    <div class="author-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">SJ</div>
+                    <div class="author-info">
+                        <h4>Sarah Johnson</h4>
+                        <p>Parent • Grade 5</p>
+                    </div>
+                </div>
+            </div>
+            <div class="voice-card">
+                <div class="voice-quote">
+                    "This isn't just a school - it's a launchpad. My son discovered his love for robotics here and now
+                    he's building his own projects."
+                </div>
+                <div class="voice-author">
+                    <div class="author-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">MC</div>
+                    <div class="author-info">
+                        <h4>Michael Chen</h4>
+                        <p>Parent • Grade 8</p>
+                    </div>
+                </div>
+            </div>
+            <div class="voice-card">
+                <div class="voice-quote">
+                    "The personalized approach changed everything. They saw my child's potential before we did and
+                    helped her soar."
+                </div>
+                <div class="voice-author">
+                    <div class="author-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">ER</div>
+                    <div class="author-info">
+                        <h4>Emily Rodriguez</h4>
+                        <p>Parent • Grade 3</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect Section -->
+    <section id="connect" class="connect">
+        <div class="connect-header">
+            <span class="section-label">Let's Talk</span>
+            <h2 class="section-title">Ready to Start the <span class="text-gradient">Journey?</span></h2>
+            <p class="connect-text">Schedule a tour, ask questions, or just say hello. We're here to help your
+                family find the perfect fit.</p>
+        </div>
+
+        <div class="connect-container">
+            <div class="connect-content">
+
+                <form class="modern-form" id="contactForm">
+                    <h3 style="font-size: 1.5rem; margin-bottom: 25px; color: var(--text-primary);">Send us a Message
+                    </h3>
+                    <div class="form-row">
+                        <div class="form-field">
+                            <input type="text" id="name" required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-field">
+                            <input type="email" id="email" required>
+                            <label for="email">Email Address</label>
+                        </div>
+                    </div>
+                    <div class="form-field">
+                        <input type="tel" id="phone">
+                        <label for="phone">Phone Number</label>
+                    </div>
+                    <div class="form-field">
+                        <select id="interest" required>
+                            <option value=""></option>
+                            <option value="explorers">Little Explorers (Ages 3-5)</option>
+                            <option value="innovators">Young Innovators (Grades 1-5)</option>
+                            <option value="pioneers">Pioneers (Grades 6-8)</option>
+                            <option value="leaders">Future Leaders (Grades 9-12)</option>
+                        </select>
+                        <label for="interest">Select your Program Interest</label>
+                    </div>
+                    <div class="form-field">
+                        <textarea id="message" rows="4" required></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <span>Send Message</span>
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+
+            <div class="connect-info">
+                <!-- Join Community Card -->
+                <div class="community-card">
+                    <div class="community-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="community-content">
+                        <h3>Join Our Community</h3>
+                    </div>
+                </div>
+
+                <!-- Contact Cards -->
+                <div class="contact-cards">
+                    <div class="info-card">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Visit Us</h4>
+                            <p>123 Innovation Drive<br>Future City, FC 12345</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>(555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>hello@novaacademy.edu</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Office Hours</h4>
+                            <p>Mon-Fri: 8AM - 5PM</p>
+                        </div>
+                    </div>
+                    <div class="social-connect">
+                        <h4>Follow Our Journey</h4>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-facebook"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-linkedin"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand">
+                <h2>;'' Academy</h2>
+                <p>Where curiosity meets innovation</p>
+            </div>
+            <div class="footer-links">
+                <a href="#journey">Journey</a>
+                <a href="#learn">Programs</a>
+                <a href="#spaces">Campus</a>
+                <a href="#connect">Connect</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2024 Academy. Think Different, Learn Better.</p>
+            <p>Design by <a target="_blank" href="https://www.asetechnologies.in">@asetechnologies</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
